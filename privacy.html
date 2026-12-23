@@ -1,14 +1,101 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Privacy policy</title></head>
-<body style="font-family:system-ui,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1rem;line-height:1.5">
-<h1>Privacy policy</h1>
-<p>wealthos-backup is a personal tool used only by its owner.</p>
-<ul>
-<li>It accesses only files it creates in the owner's own Google Drive (scope <code>drive.file</code>).</li>
-<li>Files are encrypted on the owner's computer before upload.</li>
-<li>No data is collected, shared, sold or sent to anyone else.</li>
-</ul>
-<p><a href="index.html">Home</a></p>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — DarkNeko Labs</title>
+<meta name="description" content="Privacy policy for the personal tools hosted at darkneko-id.github.io.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #F4EFE2; --ink: #17211F; --steel: #23545C; --yellow: #E7B23A; --rule: #D3CBB6; --muted: #58605A; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: "IBM Plex Sans", system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.65; }
+  a { color: inherit; }
+  a:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.5rem; }
+  header { padding: 1.75rem 0 0; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; align-items: baseline; }
+  .brand { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 1.35rem; letter-spacing: -0.02em; text-decoration: none; }
+  .brand span { color: var(--steel); }
+  header nav { display: flex; gap: 1.3rem; font-size: 0.95rem; }
+  header nav a { text-decoration: none; border-bottom: 1px solid transparent; padding-bottom: 2px; }
+  header nav a:hover { border-color: var(--ink); }
+  main { padding: 3.5rem 0 2rem; }
+  h1 { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: clamp(2.1rem, 4.5vw, 3.1rem); line-height: 1.05; letter-spacing: -0.03em; margin: 0 0 0.6rem; }
+  .updated { color: var(--muted); font-size: 0.92rem; margin: 0 0 2.5rem; }
+  h2 { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 1.45rem; letter-spacing: -0.015em; margin: 2.75rem 0 0.6rem; }
+  h3 { font-family: "IBM Plex Sans", sans-serif; font-weight: 500; font-size: 1.05rem; margin: 1.75rem 0 0.4rem; }
+  p { margin: 0 0 1rem; }
+  ul { margin: 0 0 1.2rem; padding-left: 1.25rem; }
+  li { margin-bottom: 0.4rem; }
+  code { font-family: ui-monospace, "SFMono-Regular", Menlo, monospace; font-size: 0.88em; background: #EAE4D2; padding: 1px 5px; border-radius: 2px; }
+  .rule { border: 0; border-top: 1px solid var(--rule); margin: 2.75rem 0 0; }
+  footer { border-top: 1px solid var(--rule); margin-top: 3rem; padding: 1.5rem 0 3rem; font-size: 0.92rem; color: var(--muted); display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+  footer a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rule); }
+  footer a:hover { border-color: var(--ink); }
+  footer nav { display: flex; gap: 1.2rem; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="index.html">DarkNeko <span>Labs</span></a>
+    <nav aria-label="Primary">
+      <a href="index.html#episodes">Episodes</a>
+      <a href="index.html#tools">Tools</a>
+      <a href="index.html">Home</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Privacy policy</h1>
+    <p class="updated">Last updated 23 December 2026</p>
+
+    <p>This site is the home of two personal tools run by the owner of DarkNeko Labs. Both are used only by their owner, on the owner's own accounts. Neither is offered to other users, and neither collects information about anyone else.</p>
+
+    <h2 id="wealthos-backup">wealthos-backup</h2>
+    <p>A personal backup client that stores encrypted copies of the owner's household ledger in the owner's own Google Drive.</p>
+    <ul>
+      <li>It accesses only files it creates in the owner's own Google Drive (scope <code>drive.file</code>).</li>
+      <li>Files are encrypted on the owner's computer before upload.</li>
+      <li>No data is collected, shared, sold or sent to anyone else.</li>
+    </ul>
+
+    <h2 id="youtube">YouTube uploader</h2>
+    <p>A personal script that publishes videos to the DarkNeko Labs YouTube channel, which belongs to the same Google account that authorises the script.</p>
+    <ul>
+      <li>It uses the YouTube Data API v3 with the scopes <code>youtube.upload</code>, <code>youtube</code>, <code>youtube.readonly</code> and <code>youtube.force-ssl</code>.</li>
+      <li>It uploads video files, sets their title, description, tags, category, thumbnail and captions, places videos in playlists, and reads back the channel's own video list and statistics.</li>
+      <li>It reads no other channel, no viewer data and no comments beyond the owner's own channel. It sets no comments on other people's videos.</li>
+      <li>Authorisation tokens are stored only on the owner's own computer, with file permissions restricted to the owner.</li>
+      <li>Nothing is shared with third parties, and no data is used for advertising.</li>
+    </ul>
+
+    <h2>This website</h2>
+    <ul>
+      <li>The site is static HTML hosted by GitHub Pages. It sets no cookies and runs no analytics, advertising or tracking scripts.</li>
+      <li>Typefaces are loaded from Google Fonts, which receives the visitor's IP address as part of serving the font files.</li>
+      <li>GitHub, as the host, keeps standard access logs under its own privacy statement.</li>
+    </ul>
+
+    <h2>Removing access</h2>
+    <p>Access for either tool can be revoked at any time from the Google Account permissions page (<a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>).</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy can go to the owner through <a href="https://github.com/darkneko-id" rel="noopener">github.com/darkneko-id</a>.</p>
+
+    <hr class="rule">
+  </main>
+
+  <footer>
+    <span>DarkNeko Labs — films about hidden systems.</span>
+    <nav aria-label="Elsewhere">
+      <a href="https://www.youtube.com/@darknekolabs" rel="noopener">YouTube</a>
+      <a href="https://github.com/darkneko-id" rel="noopener">GitHub</a>
+      <a href="index.html">Home</a>
+    </nav>
+  </footer>
+</div>
 </body>
 </html>
